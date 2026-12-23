@@ -91,8 +91,14 @@ def initial_history(info, text, now):
     text += info["created_at"].replace("+00:00", "Z") + ",0,estimated\n"
     times = []
     for page in range(1, (total + 99) // 100 + 1):
-        stars = api(f"/repos/{OWNER}/{quote(info['name'], safe='')}/stargazers?per_page=100&page={page}",
-                    accept="application/vnd.github.star+json", base=API_URL)
+        try:
+            stars = api(f"/repos/{OWNER}/{quote(info['name'], safe='')}/stargazers?per_page=100&page={page}",
+                        accept="application/vnd.github.star+json", base=API_URL)
+        except HTTPError as error:
+            if error.code in (403, 404):
+                times = []
+                break
+            raise
         times.extend(item["starred_at"] for item in stars if item.get("starred_at"))
     if len(times) == total:
         for count, when in enumerate(sorted(times), 1):
