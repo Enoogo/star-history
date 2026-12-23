@@ -108,6 +108,18 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/jinan-3d-model">jinan-3d-model</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jinan-3d-model/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jinan-3d-model/star-history.svg" alt="jinan-3d-model star history" width="900" loading="lazy"></a>
+
+</details>
+
+<details><summary><a href="https://github.com/Enoogo/jingluo-acupoint-study">jingluo-acupoint-study</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jingluo-acupoint-study/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jingluo-acupoint-study/star-history.svg" alt="jingluo-acupoint-study star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/kdocs-table-exporter">kdocs-table-exporter</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/kdocs-table-exporter/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/kdocs-table-exporter/star-history.svg" alt="kdocs-table-exporter star history" width="900" loading="lazy"></a>
