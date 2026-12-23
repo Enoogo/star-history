@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:02:54Z",
+  "updated": "2026-12-23T20:41:36Z",
   "repos": [
     {
       "name": "aquarius-ai",
@@ -70,6 +70,16 @@
       "name": "FreeChat",
       "stars": 0,
       "updated": "2026-12-23T15:02:47Z"
+    },
+    {
+      "name": "jinan-3d-model",
+      "stars": 0,
+      "updated": "2026-12-23T20:41:36Z"
+    },
+    {
+      "name": "jingluo-acupoint-study",
+      "stars": 0,
+      "updated": "2026-12-23T20:41:36Z"
     },
     {
       "name": "kdocs-table-exporter",
