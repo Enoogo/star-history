@@ -18,9 +18,10 @@ REPOSITORY = os.environ["GITHUB_REPOSITORY"]
 TOKEN = os.environ["GH_TOKEN"]
 ROOT = API_URL + "/repos/" + REPOSITORY
 
-def api(path, method="GET", body=None, accept="application/vnd.github+json"):
+def api(path, method="GET", body=None, accept="application/vnd.github+json", base=None):
     payload = None if body is None else json.dumps(body).encode()
-    request = Request(ROOT + path, data=payload, method=method, headers={
+    request = Request((ROOT if base is None else base) + path,
+                      data=payload, method=method, headers={
         "Authorization": "Bearer " + TOKEN,
         "Accept": accept,
         "Content-Type": "application/json",
@@ -90,8 +91,8 @@ def initial_history(info, text, now):
     text += info["created_at"].replace("+00:00", "Z") + ",0,estimated\n"
     times = []
     for page in range(1, (total + 99) // 100 + 1):
-        stars = api(f"/stargazers?per_page=100&page={page}",
-                    accept="application/vnd.github.star+json")
+        stars = api(f"/repos/{OWNER}/{quote(info['name'], safe='')}/stargazers?per_page=100&page={page}",
+                    accept="application/vnd.github.star+json", base=API_URL)
         times.extend(item["starred_at"] for item in stars if item.get("starred_at"))
     if len(times) == total:
         for count, when in enumerate(sorted(times), 1):
@@ -179,7 +180,7 @@ def main():
     now = datetime.now(timezone.utc).replace(microsecond=0)
     changed, manifest = {}, []
     for name in config["repos"]:
-        info = api("/repos/" + OWNER + "/" + quote(name, safe=""))
+        info = api("/repos/" + OWNER + "/" + quote(name, safe=""), base=API_URL)
         if info.get("private"):
             continue
         old = load_history(parent, name)
