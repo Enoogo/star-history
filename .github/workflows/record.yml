@@ -20,5 +20,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Update only the data branch
         env:
-          GH_TOKEN: \${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         run: python3 central_update.py
