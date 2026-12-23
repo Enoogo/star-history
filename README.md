@@ -4,7 +4,8 @@ This repository stores star-history data for Enoogo's public repositories.
 
 The scheduled workflow writes only to the data branch. It does not commit to
 the main branch and it does not modify the source repositories. Source
-repositories display charts from this branch with raw GitHub URLs.
+repositories display charts from this branch with raw GitHub URLs. New public
+repositories are discovered automatically on later runs.
 
 Each tracked repository has three files under data/<repository>/.
 

@@ -17,6 +17,9 @@ API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 REPOSITORY = os.environ["GITHUB_REPOSITORY"]
 TOKEN = os.environ["GH_TOKEN"]
 ROOT = API_URL + "/repos/" + REPOSITORY
+EXCLUDED = {"eime", "audiomass-android", "wechat-expotter-full",
+            "climate-data-processing-scripts", "gun-a-rat-demo2-cracked",
+            "star-history"}
 
 def api(path, method="GET", body=None, accept="application/vnd.github+json", base=None):
     payload = None if body is None else json.dumps(body).encode()
@@ -180,12 +183,29 @@ def chart(repo, rows, dark):
     ]
     return "\n".join(out) + "\n"
 
+def tracked_names(config):
+    names = []
+    try:
+        for page in range(1, 20):
+            items = api(f"/users/{OWNER}/repos?per_page=100&page={page}",
+                        base=API_URL)
+            for item in items:
+                if not item.get("private") and item["name"].lower() not in EXCLUDED:
+                    names.append(item["name"])
+            if len(items) < 100:
+                break
+        if names:
+            return sorted(set(names), key=str.casefold)
+    except (HTTPError, URLError, TimeoutError):
+        pass
+    return config["repos"]
+
 def main():
     config = json.load(open("tracked-repos.json", encoding="utf-8"))
     parent, base_tree = load_branch()
     now = datetime.now(timezone.utc).replace(microsecond=0)
     changed, manifest = {}, []
-    for name in config["repos"]:
+    for name in tracked_names(config):
         info = api("/repos/" + OWNER + "/" + quote(name, safe=""), base=API_URL)
         if info.get("private"):
             continue
