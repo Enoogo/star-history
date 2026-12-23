@@ -18,6 +18,8 @@ It is marked as estimated because stars removed before setup cannot be
 recovered. Later observations are measured total counts. A missing day is
 shown as a dashed gap.
 
+<!-- star-history-dashboard:start -->
+
 ## Repository charts
 
 The charts below read from the data branch. The centralized workflow updates the data branch twice a day in UTC.
@@ -83,3 +85,5 @@ The charts below read from the data branch. The centralized workflow updates the
 <details><summary><a href="https://github.com/Enoogo/wmc-mobile-layout">wmc-mobile-layout</a></summary>\n\n<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/wmc-mobile-layout/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/wmc-mobile-layout/star-history.svg" alt="wmc-mobile-layout star history" width="900" loading="lazy"></a>\n\n</details>
 
 <details><summary><a href="https://github.com/Enoogo/workbuddy-artifact-downloader">workbuddy-artifact-downloader</a></summary>\n\n<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/workbuddy-artifact-downloader/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/workbuddy-artifact-downloader/star-history.svg" alt="workbuddy-artifact-downloader star history" width="900" loading="lazy"></a>\n\n</details>
+
+<!-- star-history-dashboard:end -->
