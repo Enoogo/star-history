@@ -1,0 +1,33 @@
+{
+  "repos": [
+    "aquarius-ai",
+    "audio-recorder",
+    "AutoGLM-Enoogo",
+    "BaiCiZhanRememberedToExcel",
+    "Bouncy-Meme-Generator",
+    "Bouncy-Meme-Generator-Android",
+    "chaoxing-ppt-downloader",
+    "deepseek-usage-enhancer",
+    "douyin-auto-fire",
+    "douyin-auto-send",
+    "fcitx5-android-bibi-keyboard-scbh",
+    "fcitx5-android-bibi-keyboard-scbh-counter",
+    "kdocs-table-exporter",
+    "LandClaim",
+    "lianye",
+    "material-long",
+    "material-recorder",
+    "mimo-usage-by-key",
+    "official-CET-words-to-akpg",
+    "Rime-input-counter",
+    "screen-painter",
+    "SnipDrop",
+    "Tapstamp",
+    "tmen-opener",
+    "wechat-expotter",
+    "Wechat-miniprogram-scrab",
+    "wmc-mobile-layout",
+    "workbuddy-artifact-downloader",
+    "submission-logger"
+  ]
+}
