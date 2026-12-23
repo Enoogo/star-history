@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:47:17Z",
+  "updated": "2026-12-23T14:51:13Z",
   "repos": [
     {
       "name": "aquarius-ai",
@@ -15,6 +15,11 @@
       "name": "AutoGLM-Enoogo",
       "stars": 1,
       "updated": "2026-12-23T14:29:16Z"
+    },
+    {
+      "name": "AutoGLM-XRR",
+      "stars": 0,
+      "updated": "2026-12-23T14:51:13Z"
     },
     {
       "name": "BaiCiZhanRememberedToExcel",
