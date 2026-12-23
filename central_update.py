@@ -238,7 +238,7 @@ def sync_dashboard(names):
         new_text = text[:match.start()] + dashboard_block(names) + text[match.end():]
     else:
         new_text = text.rstrip() + "\n\n" + dashboard_block(names) + "\n"
-    api("/contents/README.md", method="PUT", json={
+    api("/contents/README.md", method="PUT", body={
         "message": "Refresh centralized star history dashboard",
         "content": base64.b64encode(new_text.encode("utf8")).decode("ascii"),
         "sha": file["sha"],
