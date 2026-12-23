@@ -3,6 +3,7 @@ import html
 import json
 import math
 import os
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from urllib.error import HTTPError, URLError
@@ -20,6 +21,8 @@ ROOT = API_URL + "/repos/" + REPOSITORY
 EXCLUDED = {"eime", "audiomass-android", "wechat-expotter-full",
             "climate-data-processing-scripts", "gun-a-rat-demo2-cracked",
             "star-history"}
+DASH_START = "<!-- star-history-dashboard:start -->"
+DASH_END = "<!-- star-history-dashboard:end -->"
 
 def api(path, method="GET", body=None, accept="application/vnd.github+json", base=None):
     payload = None if body is None else json.dumps(body).encode()
@@ -200,12 +203,59 @@ def tracked_names(config):
         pass
     return config["repos"]
 
+def dashboard_block(names):
+    rows = []
+    for name in names:
+        safe = html.escape(name, quote=True)
+        repo_url = "https://github.com/" + OWNER + "/" + name
+        image = "https://raw.githubusercontent.com/" + OWNER + \
+                "/star-history/data/data/" + name + "/star-history.svg"
+        rows.append(
+            f'<details><summary><a href="{repo_url}">{safe}</a></summary>\n\n'
+            f'<a href="{image}"><img src="{image}" alt="{safe} star history" width="900" loading="lazy"></a>\n\n'
+            "</details>"
+        )
+    return (
+        DASH_START + "\n\n## Repository charts\n\n"
+        "The charts below read from the data branch. The centralized workflow "
+        "updates the data branch twice a day in UTC.\n\n" +
+        "\n\n".join(rows) + "\n\n" + DASH_END
+    )
+
+def sync_dashboard(names):
+    file = api("/contents/README.md?ref=main")
+    text = base64.b64decode(file["content"]).decode("utf8")
+    match = re.search(re.escape(DASH_START) + r"(.*?)" +
+                      re.escape(DASH_END), text, re.S)
+    current = []
+    if match:
+        current = re.findall(
+            r'<summary><a href="https://github\.com/' + re.escape(OWNER) +
+            r'/([^"]+)">', match.group(1))
+    if current == names:
+        return False
+    if match:
+        new_text = text[:match.start()] + dashboard_block(names) + text[match.end():]
+    else:
+        new_text = text.rstrip() + "\n\n" + dashboard_block(names) + "\n"
+    api("/contents/README.md", method="PUT", json={
+        "message": "Refresh centralized star history dashboard",
+        "content": base64.b64encode(new_text.encode("utf8")).decode("ascii"),
+        "sha": file["sha"],
+        "branch": "main",
+    })
+    return True
+
 def main():
     config = json.load(open("tracked-repos.json", encoding="utf-8"))
     parent, base_tree = load_branch()
     now = datetime.now(timezone.utc).replace(microsecond=0)
     changed, manifest = {}, []
-    for name in tracked_names(config):
+    names = tracked_names(config)
+    dashboard_changed = sync_dashboard(names)
+    if dashboard_changed:
+        print("Dashboard list refreshed")
+    for name in names:
         info = api("/repos/" + OWNER + "/" + quote(name, safe=""), base=API_URL)
         if info.get("private"):
             continue
