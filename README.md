@@ -162,6 +162,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/QR-URL">QR-URL</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/QR-URL/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/QR-URL/star-history.svg" alt="QR-URL star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/Rime-input-counter">Rime-input-counter</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/Rime-input-counter/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/Rime-input-counter/star-history.svg" alt="Rime-input-counter star history" width="900" loading="lazy"></a>
