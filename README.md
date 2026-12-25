@@ -48,6 +48,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/aves">aves</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/aves/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/aves/star-history.svg" alt="aves star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/BaiCiZhanRememberedToExcel">BaiCiZhanRememberedToExcel</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/BaiCiZhanRememberedToExcel/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/BaiCiZhanRememberedToExcel/star-history.svg" alt="BaiCiZhanRememberedToExcel star history" width="900" loading="lazy"></a>
