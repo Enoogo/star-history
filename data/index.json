@@ -1,175 +1,180 @@
 {
-  "updated": "2026-12-24T20:39:16Z",
+  "updated": "2026-12-25T10:29:55Z",
   "repos": [
     {
       "name": "aquarius-ai",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "audio-recorder",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "AutoGLM-Enoogo",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "AutoGLM-XRR",
       "stars": 0,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
+    },
+    {
+      "name": "aves",
+      "stars": 1,
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "BaiCiZhanRememberedToExcel",
       "stars": 2,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "Bouncy-Meme-Generator",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "Bouncy-Meme-Generator-Android",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "chaoxing-ppt-downloader",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "deepseek-usage-enhancer",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "douyin-auto-fire",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "douyin-auto-send",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "fcitx5-android-bibi-keyboard-scbh",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "fcitx5-android-bibi-keyboard-scbh-counter",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "FreeChat",
-      "stars": 0,
-      "updated": "2026-12-24T10:21:26Z"
+      "stars": 1,
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "jinan-3d-model",
       "stars": 0,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "jingluo-acupoint-study",
       "stars": 0,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "kdocs-table-exporter",
       "stars": 7,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "LandClaim",
       "stars": 2,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "lianye",
       "stars": 2,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "material-long",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "material-recorder",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "mimo-usage-by-key",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "official-CET-words-to-akpg",
       "stars": 2,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "QR-URL",
       "stars": 0,
-      "updated": "2026-12-24T20:39:16Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "Rime-input-counter",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "screen-painter",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "SnipDrop",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "submission-logger",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "Tapstamp",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "tmen-opener",
       "stars": 2,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "wechat-expotter",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "Wechat-miniprogram-scrab",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "wmc-mobile-layout",
       "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "updated": "2026-12-25T10:29:55Z"
     },
     {
       "name": "workbuddy-artifact-downloader",
-      "stars": 1,
-      "updated": "2026-12-24T10:21:26Z"
+      "stars": 2,
+      "updated": "2026-12-25T10:29:55Z"
     }
   ]
 }
