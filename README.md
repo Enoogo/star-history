@@ -114,6 +114,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/im-not-studying">im-not-studying</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/im-not-studying/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/im-not-studying/star-history.svg" alt="im-not-studying star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/jinan-3d-model">jinan-3d-model</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jinan-3d-model/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/jinan-3d-model/star-history.svg" alt="jinan-3d-model star history" width="900" loading="lazy"></a>
@@ -153,6 +159,12 @@ The charts below read from the data branch. The centralized workflow updates the
 <details><summary><a href="https://github.com/Enoogo/material-recorder">material-recorder</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-recorder/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-recorder/star-history.svg" alt="material-recorder star history" width="900" loading="lazy"></a>
+
+</details>
+
+<details><summary><a href="https://github.com/Enoogo/material-weather">material-weather</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-weather/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-weather/star-history.svg" alt="material-weather star history" width="900" loading="lazy"></a>
 
 </details>
 
