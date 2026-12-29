@@ -246,4 +246,10 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/xkld">xkld</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/xkld/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/xkld/star-history.svg" alt="xkld star history" width="900" loading="lazy"></a>
+
+</details>
+
 <!-- star-history-dashboard:end -->
