@@ -60,6 +60,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/bing-paper-downloader">bing-paper-downloader</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/bing-paper-downloader/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/bing-paper-downloader/star-history.svg" alt="bing-paper-downloader star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/Bouncy-Meme-Generator">Bouncy-Meme-Generator</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/Bouncy-Meme-Generator/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/Bouncy-Meme-Generator/star-history.svg" alt="Bouncy-Meme-Generator star history" width="900" loading="lazy"></a>
