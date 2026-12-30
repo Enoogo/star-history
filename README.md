@@ -156,6 +156,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/material-broadcast">material-broadcast</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-broadcast/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-broadcast/star-history.svg" alt="material-broadcast star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/material-long">material-long</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-long/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-long/star-history.svg" alt="material-long star history" width="900" loading="lazy"></a>
