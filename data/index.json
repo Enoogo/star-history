@@ -1,205 +1,210 @@
 {
-  "updated": "2026-12-30T21:23:03Z",
+  "updated": "2026-12-31T10:53:47Z",
   "repos": [
     {
       "name": "aquarius-ai",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "audio-recorder",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "AutoGLM-Enoogo",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "AutoGLM-XRR",
       "stars": 0,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "aves",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "BaiCiZhanRememberedToExcel",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "bing-paper-downloader",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "Bouncy-Meme-Generator",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "Bouncy-Meme-Generator-Android",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "chaoxing-ppt-downloader",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "deepseek-usage-enhancer",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "douyin-auto-fire",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "douyin-auto-send",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "fcitx5-android-bibi-keyboard-scbh",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "fcitx5-android-bibi-keyboard-scbh-counter",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "FreeChat",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "im-not-studying",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "jinan-3d-model",
       "stars": 0,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "jingluo-acupoint-study",
       "stars": 0,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "kdocs-table-exporter",
       "stars": 7,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "LandClaim",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "lianye",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
-    },
-    {
-      "name": "material-broadcast",
-      "stars": 1,
-      "updated": "2026-12-30T21:23:03Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "material-long",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
+    },
+    {
+      "name": "material-radio",
+      "stars": 1,
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "material-recorder",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "material-weather",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "mimo-usage-by-key",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "official-CET-words-to-akpg",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "QR-URL",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "Rime-input-counter",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "screen-painter",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "SnipDrop",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "submission-logger",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "Tapstamp",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "tmen-opener",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "wechat-expotter",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "Wechat-miniprogram-scrab",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "wmc-mobile-layout",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "workbuddy-artifact-downloader",
       "stars": 2,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
     },
     {
       "name": "xkld",
       "stars": 1,
-      "updated": "2026-12-30T10:44:06Z"
+      "updated": "2026-12-31T10:53:47Z"
+    },
+    {
+      "name": "zhongyao-study-site",
+      "stars": 1,
+      "updated": "2026-12-31T10:53:47Z"
     }
   ]
 }
