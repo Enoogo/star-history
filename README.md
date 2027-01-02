@@ -162,6 +162,12 @@ The charts below read from the data branch. The centralized workflow updates the
 
 </details>
 
+<details><summary><a href="https://github.com/Enoogo/material-quiz">material-quiz</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-quiz/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-quiz/star-history.svg" alt="material-quiz star history" width="900" loading="lazy"></a>
+
+</details>
+
 <details><summary><a href="https://github.com/Enoogo/material-radio">material-radio</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-radio/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/material-radio/star-history.svg" alt="material-radio star history" width="900" loading="lazy"></a>
@@ -267,6 +273,12 @@ The charts below read from the data branch. The centralized workflow updates the
 <details><summary><a href="https://github.com/Enoogo/zhongyao-study-site">zhongyao-study-site</a></summary>
 
 <a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/zhongyao-study-site/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/zhongyao-study-site/star-history.svg" alt="zhongyao-study-site star history" width="900" loading="lazy"></a>
+
+</details>
+
+<details><summary><a href="https://github.com/Enoogo/zhongzhen">zhongzhen</a></summary>
+
+<a href="https://raw.githubusercontent.com/Enoogo/star-history/data/data/zhongzhen/star-history.svg"><img src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/zhongzhen/star-history.svg" alt="zhongzhen star history" width="900" loading="lazy"></a>
 
 </details>
 
